@@ -1,0 +1,16 @@
+# penplotter.net
+
+> A printable pen plotter kit for the Bambu Lab A1 mini, and a free browser tool that turns SVG, PNG and JPG files into G-code for it. MIT licence. Designed and built by Ron Kadouri. Not affiliated with Bambu Lab or STABILO.
+
+## Pages
+- [Home](https://penplotter.net/): what the kit is, the parts, picture modes, patterns, first run, downloads.
+- [The model](https://penplotter.net/model/): how the mount, pen carrier and pen fit together, and why.
+- [Tool](https://penplotter.net/tool/): SVG, PNG or JPG in, G-code for microSD or a 3MF for Bambu Studio out. Files stay in the browser.
+- [Setup guide](https://penplotter.net/guide/): printing, fitting, first run, height test, calibration, saving and running a file.
+
+## Key facts
+- Printer: Bambu Lab A1 mini. The tool lists the A1 as not tested.
+- Pen: STABILO point 88, 0.4 mm.
+- Printed parts: mount and pen carrier, about 50 g of PLA or PETG, plus four test rings for fit.
+- Drawing area: 160 by 164 mm.
+- Inputs: SVG, PNG, JPG. Outputs: .gcode for the microSD card, .3mf for Bambu Studio (Bambu Studio output not yet tested).
