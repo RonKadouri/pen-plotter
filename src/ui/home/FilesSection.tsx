@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react'
 import licence from '../../../LICENSE?raw'
 import blueprintUrl from '../../art/blueprint.svg'
 import { site } from '../../i18n/site'
-import { REPO_URL, modelUrl } from '../../links'
+import { SOURCE_URL, modelUrl } from '../../links'
 import { Arrow } from '../shared/Arrow'
 import { Choice } from '../shared/Choice'
 import actions from '../shared/actions.module.css'
@@ -61,12 +61,10 @@ export function FilesSection(): ReactNode {
   return (
     <Section id="files" title={files.title} className={styles.layout}>
       <div className={styles.terms}>
-        <p className={styles.body}>{REPO_URL ? files.bodyWithCode : files.body}</p>
-        {REPO_URL && (
-          <a className={actions.thin} href={REPO_URL}>
-            {files.source}
-          </a>
-        )}
+        <p className={styles.body}>{files.body}</p>
+        <a className={actions.thin} href={SOURCE_URL}>
+          {files.source}
+        </a>
       </div>
       <img className={styles.blueprint} src={blueprintUrl} alt={files.blueprint} loading="lazy" decoding="async" />
       <PartFiles name={files.mount} size={files.mountSize} print={files.mountPrint}>

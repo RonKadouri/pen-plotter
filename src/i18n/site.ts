@@ -118,8 +118,7 @@ export const site = {
   },
   files: {
     title: 'Yours, even to sell.',
-    body: 'The model is under the MIT licence. Print it, install it, change it, sell it.',
-    bodyWithCode: 'The model and the code are under the MIT licence. Print, install, change and sell them.',
+    body: 'The model and the code are under the MIT licence. Print, install, change and sell them.',
     blueprint: 'Drawing of the mount from the front, the side and the back: 53 mm wide, 60 mm deep and 74 mm tall',
     licence: 'Licence text',
     source: 'Source code',

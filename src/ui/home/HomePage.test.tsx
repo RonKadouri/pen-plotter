@@ -284,7 +284,7 @@ describe('taking it home', () => {
 
   test('offers files that exist, each named for its part', () => {
     open()
-    const downloads = inside('files').getAllByRole('link')
+    const downloads = inside('files').getAllByRole('link').filter((link) => link.hasAttribute('download'))
     expect(downloads.map((link) => link.getAttribute('aria-label'))).toEqual([
       files.of(files.stl, files.mount),
       files.of(files.project, files.rings),
@@ -296,7 +296,6 @@ describe('taking it home', () => {
       const path = `public${link.getAttribute('href')}`
       expect(existsSync(path), path).toBe(true)
       expect(statSync(path).size).toBeGreaterThan(10_000)
-      expect(link).toHaveAttribute('download')
     }
   })
 
@@ -309,6 +308,15 @@ describe('taking it home', () => {
     })
     expect(new Set(carriers).size).toBe(RING_DOTS.length * 2)
     for (const file of carriers) expect(existsSync(`public${file}`), `public${file}`).toBe(true)
+  })
+
+  test('links to the source code beside the files and in the footer', () => {
+    open()
+    const inFooter = within(screen.getByRole('contentinfo'))
+    for (const place of [inside('files'), inFooter]) {
+      expect(place.getByRole('link', { name: files.source })).toHaveAttribute('href', 'https://github.com/RonKadouri/pen-plotter/tree/source')
+    }
+    expect(section('files')).toHaveTextContent('The model and the code are under the MIT licence.')
   })
 
   test('shows the licence that comes with the project', () => {

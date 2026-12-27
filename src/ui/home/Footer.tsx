@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { site } from '../../i18n/site'
-import { modelUrl } from '../../links'
+import { modelUrl, SOURCE_URL } from '../../links'
 import { sectionHref, toolHref } from '../../router'
 import { PageLink } from '../shared/PageLink'
 import styles from './Footer.module.css'
@@ -32,6 +32,7 @@ export function Footer(): ReactNode {
             <li><a href={modelUrl('a1-mini-test-rings.3mf')} download>{files.rings}, 3MF</a></li>
             <li><a href={modelUrl('a1-mini-pen-carrier.3mf')} download>{files.carrier}, 3MF</a></li>
             <li><a href={modelUrl('a1-mini-pen-carrier.stl')} download>{files.carrier}, STL</a></li>
+            <li><a href={SOURCE_URL}>{files.source}</a></li>
           </ul>
         </div>
         <div className={styles.notes}>
