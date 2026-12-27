@@ -1,0 +1,12 @@
+.field { display: grid; min-width: 0; align-content: start; gap: var(--space-2xs); }
+.label { font-size: var(--text-sm); line-height: 1.4; color: var(--color-ink-2); }
+.entry { display: flex; align-items: baseline; gap: var(--space-2xs); padding-inline: var(--space-sm); border-radius: 10px; background: var(--color-paper); box-shadow: inset 0 0 0 1px transparent; transition: box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); }
+.entry:hover { background: var(--color-paper-2); }
+.entry:focus-within { background: var(--color-sheet); box-shadow: inset 0 0 0 2px var(--color-ink); }
+.input { width: 100%; min-width: 0; min-height: 44px; padding: 0; border: 0; border-radius: 0; outline: none; background: none; font-variant-numeric: tabular-nums; }
+.unit { flex: none; font-size: var(--text-sm); color: var(--color-muted); }
+.limits { font-size: var(--text-sm); line-height: 1.4; color: var(--color-error); }
+
+.field:has(.input:disabled), .field:has(.input:disabled) .label { color: var(--color-muted); }
+.input:disabled { cursor: not-allowed; }
+.field:has(.input:disabled) .entry { background: transparent; box-shadow: inset 0 0 0 1px var(--color-rule); }

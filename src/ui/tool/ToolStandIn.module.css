@@ -1,0 +1,4 @@
+.cell { display: grid; align-content: center; gap: var(--space-lg); padding: var(--space-xl); border-radius: var(--radius-cell); background: var(--color-cell); }
+.text { max-width: 56ch; font-size: var(--text-lg); line-height: 1.45; }
+
+@media (max-width: 60rem) { .cell { padding: var(--space-lg); } }

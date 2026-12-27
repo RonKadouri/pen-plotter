@@ -1,0 +1,2 @@
+/* A single pass of the pen, at its real width on the sheet. */
+.penLine { fill: none; stroke: var(--color-accent); stroke-width: 0.4; stroke-linecap: round; }

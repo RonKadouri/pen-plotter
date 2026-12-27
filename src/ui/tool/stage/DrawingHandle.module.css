@@ -1,0 +1,8 @@
+.handle { position: absolute; cursor: grab; }
+.handle:active { cursor: grabbing; }
+.handle:focus { touch-action: none; }
+.handle:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 26px; }
+
+/* Thin at rest, thick in the hand. */
+.marks { position: absolute; width: 1px; height: 1px; overflow: visible; fill: none; stroke: var(--color-ink); stroke-width: 1; pointer-events: none; }
+.handle:hover .marks, .handle:focus .marks { stroke-width: 3; }

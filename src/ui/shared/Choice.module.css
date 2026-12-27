@@ -1,0 +1,13 @@
+/* One switch with a few places. */
+.tabs { display: flex; gap: 2px; padding: 3px; border-radius: 12px; background: var(--color-paper-2); }
+
+.option { position: relative; display: block; min-width: 0; cursor: pointer; }
+.tabs .option { flex: 1 1 auto; }
+.label { display: flex; align-items: center; min-height: 44px; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), padding var(--dur-short) var(--ease-out); }
+.tabs .label { justify-content: center; min-height: 40px; padding-inline: var(--space-sm); border-radius: 9px; font-size: var(--text-sm); font-weight: var(--weight-medium); line-height: 1.2; text-align: center; }
+
+.tabs .option:hover .label { background: var(--color-paper-3); }
+.tabs .option input:checked + .label { background: var(--color-ink); color: var(--color-on-ink); }
+.option:has(input:focus-visible) { z-index: var(--z-base); outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.tabs .option:has(input:focus-visible) { border-radius: 10px; }
+.option input:disabled + .label { background: none; color: var(--color-muted); cursor: not-allowed; }

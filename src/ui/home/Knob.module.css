@@ -1,0 +1,16 @@
+.knob { position: relative; display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: var(--space-sm); width: 100%; height: 100%; padding: var(--space-md); font-size: var(--text-sm); }
+/* Flat ink with hairlines around it, like the dial of the leaning pen further down. */
+.dial { width: 100%; height: 100%; min-height: 0; overflow: visible; }
+.scale { fill: none; stroke: var(--color-ink); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.disc { fill: var(--color-ink); }
+.pointer { fill: none; stroke: var(--color-accent); stroke-width: 3; }
+.words { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: var(--space-xs); line-height: 1.3; }
+.value { font-family: var(--font-code); }
+.input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+.input:disabled { cursor: default; }
+.knob:has(:focus-visible) { outline: 3px solid var(--color-accent); outline-offset: -5px; border-radius: var(--radius-cell); }
+
+/* No room beside the label for the longest value; the scale still shows it. */
+@container (max-width: 190px) {
+  .value { display: none; }
+}

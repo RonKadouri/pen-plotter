@@ -1,0 +1,14 @@
+.footer { position: relative; margin-block-start: var(--section-gap); padding-block-end: var(--space-xl); background: var(--color-accent); color: var(--color-ink); overflow: hidden; }
+/* Seven letters as wide as the window. The p's tail hangs into the row of links. */
+.word { padding-inline-start: 1.2vw; font-size: 32.4vw; font-weight: var(--weight-bold); line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap; user-select: none; }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr); gap: var(--gap-columns); margin-block-start: -3vw; padding-inline: 21vw var(--gutter); font-size: var(--text-sm); }
+.head { margin-block-end: var(--space-xs); font-size: var(--text-sm); font-weight: var(--weight-bold); letter-spacing: 0; }
+.columns a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: none; }
+.columns a:hover { text-decoration: underline; }
+.note { max-width: 44ch; margin-block-end: var(--space-xs); }
+
+@media (max-width: 60rem) {
+  .columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); row-gap: var(--space-lg); margin-block-start: var(--space-md); padding-inline: var(--gutter); }
+  .columns a { min-height: 44px; }
+  .notes { grid-column: 1 / -1; }
+}

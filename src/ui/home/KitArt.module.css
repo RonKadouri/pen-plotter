@@ -1,0 +1,7 @@
+.kit { width: 100%; height: 100%; overflow: visible; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Along the sleeve, in the drawing's own millimetres. */
+  .sliding { animation: seat 1100ms var(--ease-in-out) 350ms backwards; }
+}
+@keyframes seat { from { transform: translate(15.7px, -56.4px); } }

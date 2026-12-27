@@ -1,0 +1,32 @@
+/* A second device over the first: a sheet to read, and the button under it. */
+.dialog { --inset: 40px; position: fixed; inset: 0 0 0 auto; width: 100%; max-width: 640px; height: 100dvh; max-height: none; margin: 0; padding: var(--gap-cell); border: 0; background: var(--color-ink); color: var(--color-ink); }
+.dialog::backdrop { background: rgb(20 20 20 / 0.55); }
+.sheet { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: var(--gap-cell); height: 100%; }
+
+.scroller { overflow-y: auto; padding: var(--space-md) var(--inset) var(--space-lg); border-radius: var(--radius-cell); background: var(--color-cell); overscroll-behavior: contain; scrollbar-width: thin; }
+.close { display: flex; margin-inline: auto calc(var(--space-md) - var(--inset)); }
+.scroller h2 { font-size: clamp(2.25rem, 5svh, 3.25rem); }
+
+.reminders { margin-block: var(--space-lg); line-height: 1.45; }
+.reminders li { padding-block: 10px; border-block-start: 1px solid var(--color-ink); }
+/* What can damage the printer. */
+.reminders .caution { margin-inline: calc(-1 * var(--space-sm)); padding-inline: var(--space-sm); background: var(--color-accent); font-weight: var(--weight-medium); }
+
+.options { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-md); align-items: end; }
+.name { display: grid; gap: var(--space-2xs); font-size: var(--text-sm); color: var(--color-ink-2); }
+.name input { min-width: 0; min-height: 46px; padding: 0 var(--space-sm); border: 0; border-radius: 10px; background: var(--color-paper); color: var(--color-ink); font-size: var(--text-md); }
+.name input:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 0; background: var(--color-sheet); }
+.status { min-height: 3lh; margin-block-start: var(--space-md); color: var(--color-ink-2); }
+.status bdi { font-family: var(--font-code); color: var(--color-ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .dialog[open] { animation: arrive var(--dur-long) var(--ease-out); }
+  .dialog[open]::backdrop { animation: veil var(--dur-long) var(--ease-out); }
+}
+@keyframes arrive { from { transform: translateX(100%); } }
+@keyframes veil { from { opacity: 0; } }
+
+@media (max-width: 40rem) {
+  .dialog { --inset: 20px; }
+  .options { grid-template-columns: minmax(0, 1fr); }
+}

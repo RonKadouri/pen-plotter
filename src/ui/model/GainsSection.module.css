@@ -1,0 +1,24 @@
+.device { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-cell); margin-block-start: var(--space-xl); padding: var(--gap-cell); border-radius: var(--radius-frame); background: var(--color-ink); box-shadow: var(--shadow-frame); }
+.device > li { min-width: 0; padding: var(--space-lg); border-radius: var(--radius-cell); background: var(--color-cell); }
+
+.count { display: grid; align-content: space-between; gap: var(--space-xs); height: 100%; }
+.figure { display: block; margin-block-end: var(--space-lg); margin-inline-start: -0.04em; font-size: clamp(6rem, 13vw, 13rem); font-weight: var(--weight-bold); line-height: 0.8; letter-spacing: -0.045em; }
+
+.parts { grid-column: 1 / 3; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-md); }
+.plate { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.device > .screws { background: var(--color-accent); }
+.rings { grid-column: 1 / 4; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: end; gap: var(--space-xl); }
+.row { width: 100%; height: auto; }
+.device > .printer { display: grid; align-content: end; background: var(--hatch), #242424; color: var(--color-on-ink); }
+.device > .printer p { color: var(--color-on-ink); }
+
+@media (max-width: 60rem) {
+  .device { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .parts, .rings, .printer { grid-column: 1 / -1; }
+  .printer { min-height: 200px; }
+}
+@media (max-width: 40rem) {
+  .device > li { padding: var(--space-md); }
+  .parts, .rings { grid-template-columns: minmax(0, 1fr); }
+  .screws, .height { grid-column: 1 / -1; }
+}

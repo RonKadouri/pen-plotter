@@ -1,0 +1,1 @@
+.section { padding-block-start: var(--section-gap); scroll-margin-top: calc(-0.5 * var(--section-gap)); }

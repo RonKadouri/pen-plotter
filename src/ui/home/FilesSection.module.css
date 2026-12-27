@@ -1,0 +1,24 @@
+.layout { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); }
+.layout > h2 { grid-column: 1 / 8; max-width: 7em; }
+.terms { grid-column: 9 / -1; align-self: end; display: grid; justify-items: start; gap: var(--space-md); }
+.body { max-width: 36ch; font-size: var(--text-lg); line-height: 1.4; }
+.blueprint { grid-column: 1 / -1; width: 100%; height: auto; margin-block: var(--space-2xl) var(--space-xl); }
+
+.part { grid-column: span 4; display: grid; grid-template-rows: auto auto 1fr; gap: var(--space-md); padding-block: var(--space-md) var(--space-xl); border-block-start: clamp(6px, 0.7vw, 10px) solid var(--color-ink); }
+.name { font-size: var(--text-title); }
+.print { font-size: var(--text-sm); line-height: 1.6; }
+.use { max-width: 40ch; }
+.actions { grid-row: 4; display: flex; flex-wrap: wrap; align-content: end; gap: var(--space-xs); }
+.sizes { flex: 1 0 100%; max-width: 420px; margin-block-end: var(--space-xs); }
+
+.licence { grid-column: 1 / -1; border-block-start: 1px solid var(--color-ink); }
+.licence summary { width: fit-content; min-height: 48px; padding-block: 12px; cursor: pointer; }
+.licence summary:hover { text-decoration: underline; }
+.text { max-height: 24rem; margin: 0 0 var(--space-lg); overflow: auto; font-family: var(--font-code); font-size: var(--text-sm); line-height: 1.6; white-space: pre-wrap; }
+
+@media (max-width: 60rem) {
+  .layout > h2, .terms { grid-column: 1 / -1; }
+  .terms { margin-block-start: var(--space-md); }
+  .blueprint { margin-block: var(--space-xl) var(--space-lg); }
+}
+@media (max-width: 60rem) { .part { grid-column: 1 / -1; } }

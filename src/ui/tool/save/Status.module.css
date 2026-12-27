@@ -1,0 +1,6 @@
+.problem { color: var(--color-error); }
+.retry { min-height: 36px; font-size: inherit; }
+.code { margin-block-start: var(--space-xs); padding: var(--space-xs) 0; border-radius: 10px; background: var(--color-ink); font-size: var(--text-sm); }
+
+/* On a phone the preview needs the room more than the file's own lines do. */
+@media (max-width: 40rem) { .code { display: none; } }

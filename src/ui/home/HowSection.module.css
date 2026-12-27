@@ -1,0 +1,10 @@
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap-columns); margin-block-start: var(--space-2xl); }
+.step { padding-block-start: var(--space-md); border-block-start: clamp(6px, 0.7vw, 10px) solid var(--color-ink); }
+.number { display: block; font-size: clamp(3.5rem, 7vw, 7rem); font-weight: var(--weight-bold); line-height: 0.8; letter-spacing: var(--tracking-display); }
+.text { max-width: 34ch; margin-block-start: var(--space-lg); font-size: var(--text-lg); line-height: 1.4; }
+
+@media (max-width: 48rem) {
+  .steps { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); margin-block-start: var(--space-lg); }
+  .step { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); column-gap: var(--space-md); }
+  .text { margin-block-start: 0; }
+}

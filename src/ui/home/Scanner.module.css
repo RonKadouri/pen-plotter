@@ -1,0 +1,7 @@
+/* The slider's thumb is 22px wide; the line stands on its middle. */
+.scanner { --at: calc(var(--share) * (100% - 22px) + 11px); }
+.sheet { position: relative; overflow: hidden; background: var(--color-sheet); cursor: ew-resize; touch-action: pan-y; user-select: none; }
+.picture { width: 100%; height: auto; clip-path: inset(0 0 0 var(--at)); }
+.lines { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
+.edge { position: absolute; inset-block: 0; inset-inline-start: calc(var(--at) - 1px); width: 2px; background: var(--color-ink); }
+.failure { font-size: var(--text-md); color: var(--color-error); }

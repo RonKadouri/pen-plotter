@@ -1,0 +1,20 @@
+.layout { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto 1fr; column-gap: var(--gap-columns); }
+.layout > h2, .kinds, .own { grid-column: 7 / -1; }
+.scanner { grid-column: 1 / 6; grid-row: 1 / 4; }
+
+.kinds { max-width: 30rem; margin-block-start: var(--space-2xl); }
+/* All three texts share one place, so the page never jumps. */
+.texts { display: grid; margin-block-start: var(--space-lg); }
+.text { grid-area: 1 / 1; max-width: 40ch; font-size: var(--text-lg); line-height: 1.4; visibility: hidden; }
+.text[data-shown] { visibility: visible; }
+
+.own { align-self: end; margin-block: var(--space-2xl) 44px; }
+.privacy { max-width: 40ch; margin-block-start: var(--space-md); color: var(--color-ink-2); }
+
+@media (max-width: 60rem) {
+  .layout { grid-template-rows: none; }
+  .layout > h2, .kinds, .own, .scanner { grid-column: 1 / -1; grid-row: auto; }
+  .kinds { margin-block-start: var(--space-lg); }
+  .scanner { max-width: 34rem; margin-block-start: var(--space-lg); order: 1; }
+  .own { order: 2; margin-block: var(--space-lg) 0; }
+}

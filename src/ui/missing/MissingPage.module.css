@@ -1,0 +1,3 @@
+.missing { display: grid; justify-items: start; gap: var(--space-lg); padding-block: var(--space-2xl) 0; }
+.links { font-size: var(--text-title); }
+.links a { display: inline-flex; align-items: center; min-height: 48px; }

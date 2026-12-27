@@ -1,0 +1,16 @@
+.stage { display: grid; grid-template-rows: minmax(0, 1fr) auto auto; min-width: 0; min-height: 0; padding: var(--space-lg); border-radius: var(--radius-cell); background: var(--color-cell); }
+.room { display: grid; place-items: center; min-width: 0; min-height: 0; }
+.view { position: relative; user-select: none; }
+
+.sheet { position: absolute; overflow: hidden; background: var(--color-sheet); transition: background-color var(--dur-short) var(--ease-out); }
+/* Ready to catch. */
+.sheet[data-dropping] { background: var(--color-accent); }
+
+.pen { position: absolute; left: -7px; top: -7px; width: 14px; height: 14px; border: 2px solid var(--color-ink); border-radius: 50%; background: var(--color-accent); pointer-events: none; }
+.front { margin-block: var(--space-2xs) var(--space-sm); font-size: var(--text-xs); line-height: 1.4; color: var(--color-muted); text-align: center; }
+
+@media (max-width: 60rem) {
+  .stage { padding: var(--space-sm); }
+  /* The bed is nearly square, so the width decides. */
+  .room { aspect-ratio: 1; width: 100%; max-height: 74svh; }
+}

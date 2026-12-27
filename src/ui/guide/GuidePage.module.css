@@ -1,0 +1,22 @@
+.hero { padding-block: var(--space-xl) var(--space-2xl); }
+.title { max-width: 10em; font-size: clamp(2.75rem, 7vw, 7.5rem); line-height: 0.95; letter-spacing: var(--tracking-display); }
+.lead { max-width: 40ch; margin-block-start: var(--space-lg); font-size: var(--text-lg); line-height: 1.4; }
+
+/* The name of a step on the left and what to do on the right, under one thick bar. */
+.part { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); padding-block: var(--space-md) var(--space-2xl); border-block-start: clamp(6px, 0.7vw, 10px) solid var(--color-ink); scroll-margin-top: var(--space-md); }
+.name { grid-column: 1 / 6; font-size: clamp(1.75rem, 3.2vw, 3rem); line-height: 1.02; letter-spacing: var(--tracking-display); }
+.body { grid-column: 7 / -1; }
+.points li { max-width: 60ch; padding-block: var(--space-sm); font-size: var(--text-lg); line-height: 1.45; }
+.points li:first-child { padding-block-start: 0; }
+.points li + li { border-block-start: 1px solid var(--color-rule); }
+.link { margin-block-start: var(--space-md); }
+
+.files { margin-block-start: var(--space-md); border-block-end: 1px solid var(--color-ink); }
+.file { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); border-block-start: 1px solid var(--color-ink); }
+.kinds { display: flex; gap: var(--space-xs); }
+.kinds a { display: inline-flex; align-items: center; min-height: 48px; padding-inline: var(--space-xs); }
+
+@media (max-width: 60rem) {
+  .name, .body { grid-column: 1 / -1; }
+  .body { margin-block-start: var(--space-md); }
+}

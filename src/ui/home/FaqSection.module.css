@@ -1,0 +1,16 @@
+.layout { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); }
+.layout > h2 { grid-column: 1 / 6; max-width: 7em; }
+.list { grid-column: 7 / -1; border-block-end: 1px solid var(--color-ink); }
+.item { border-block-start: 1px solid var(--color-ink); }
+.item summary { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); min-height: 48px; padding-block: var(--space-sm); list-style: none; cursor: pointer; }
+.item summary::-webkit-details-marker { display: none; }
+.item summary::after { content: "+"; flex: none; font-size: var(--text-title); line-height: 1; }
+.item[open] summary::after { content: "–"; }
+.item summary:hover .question { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.question { font-size: var(--text-lg); line-height: 1.4; }
+.answer { max-width: 60ch; padding-block-end: var(--space-lg); }
+
+@media (max-width: 60rem) {
+  .layout > h2, .list { grid-column: 1 / -1; }
+  .list { margin-block-start: var(--space-lg); }
+}

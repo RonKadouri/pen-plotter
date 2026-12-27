@@ -1,0 +1,12 @@
+.area { display: grid; gap: var(--gap-cell); }
+.status { min-height: calc(3lh + 2 * var(--space-md)); padding: var(--space-md) var(--inset); border-radius: var(--radius-cell); background: var(--color-cell); font-size: var(--text-sm); line-height: 1.45; }
+/* Side by side, or one across the whole width when there is only one. */
+.ways { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--gap-cell); }
+.ways button { line-height: 1.2; }
+
+/* On narrow windows it stays in reach while the page scrolls. */
+@media (max-width: 60rem) {
+  .area { position: sticky; bottom: 0; z-index: var(--z-raised); padding-block-end: var(--gap-cell); background: var(--color-ink); }
+  .status { min-height: 0; padding-block: var(--space-sm); }
+  .ways button { font-size: var(--text-md); }
+}

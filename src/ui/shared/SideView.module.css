@@ -1,0 +1,3 @@
+.line { fill: none; stroke: var(--color-ink); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.pen, .needle { fill: var(--color-pen); }
+.carrier { fill: var(--color-accent); stroke: var(--color-ink); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }

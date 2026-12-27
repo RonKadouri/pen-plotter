@@ -1,0 +1,12 @@
+/* The whole window is the device: cells with thin black gaps. */
+.page { --panel: 448px; --inset: 24px; position: relative; height: 100dvh; min-height: 640px; background: var(--color-ink); }
+.page > header { position: absolute; inset: var(--gap-cell) var(--gap-cell) auto auto; width: var(--panel); height: var(--nav-height); z-index: var(--z-raised); }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) var(--panel); gap: var(--gap-cell); height: 100%; padding: var(--gap-cell); outline: none; }
+.column { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: var(--gap-cell); min-height: 0; padding-block-start: calc(var(--nav-height) + var(--gap-cell)); }
+
+@media (max-width: 60rem) {
+  .page { --inset: var(--gutter); height: auto; min-height: 0; padding: var(--gap-cell); }
+  .page > header { position: relative; inset: auto; width: auto; margin-block-end: var(--gap-cell); }
+  .main { grid-template-columns: minmax(0, 1fr); height: auto; padding: 0; }
+  .column { padding-block-start: 0; grid-template-rows: auto auto; }
+}

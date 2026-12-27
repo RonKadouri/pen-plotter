@@ -1,0 +1,1 @@
+.failure { display: grid; align-content: center; justify-items: start; gap: var(--space-lg); min-height: 100svh; }

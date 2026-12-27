@@ -1,0 +1,10 @@
+.button { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 88px; padding: 0 var(--inset); border: 0; border-radius: var(--radius-cell); background: var(--hatch), #242424; color: var(--color-on-ink); font-size: var(--text-title); font-weight: var(--weight-medium); letter-spacing: var(--tracking-title); text-align: start; cursor: not-allowed; transition: background-color var(--dur-short) var(--ease-out); }
+.button svg { width: 28px; height: 28px; transition: transform var(--dur-short) var(--ease-out); }
+.button:focus-visible { outline: 3px solid var(--color-on-ink); outline-offset: -9px; }
+.button[data-ready] { background: var(--color-accent); color: var(--color-ink); cursor: pointer; }
+.button[data-ready]:focus-visible { outline-color: var(--color-ink); }
+.button[data-ready]:hover { background: var(--color-accent-hover); }
+.button[data-ready]:hover svg { transform: translateY(3px); }
+.button[data-ready]:active { background: var(--color-accent-shade); }
+
+@media (max-width: 60rem) { .button { min-height: 64px; } }

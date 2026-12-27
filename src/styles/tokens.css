@@ -1,0 +1,42 @@
+:root {
+  /* Space */
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
+
+  /* Type: one grotesk, set very large or quite small */
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.125rem; --text-title: 1.375rem;
+  --text-section: clamp(2.25rem, 4.6vw, 4.5rem);
+  --text-figure: clamp(7rem, 17vw, 17rem);
+  --weight-body: 400; --weight-medium: 500; --weight-bold: 650;
+  --tracking-display: -0.045em; --tracking-title: -0.02em;
+  --leading-display: 0.98;
+  --font-body: "Geist Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-code: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Grey ground, lighter cells, black ink */
+  --color-paper: #e4e4e4; --color-cell: #f2f2f2; --color-sheet: #fafafa; --color-paper-2: #d8d8d8; --color-paper-3: #cccccc;
+  --color-ink: #141414; --color-ink-2: #3a3a3a; --color-muted: #585858; --color-rule: #b9b9b9;
+  --color-on-ink: #f2f2f2; --color-on-ink-muted: #a6a6a6;
+
+  /* The product: a white mount, an orange carrier, a black pen */
+  --color-accent: #f04e00; --color-accent-hover: #ff6114; --color-accent-shade: #c23f00; --color-accent-ink: var(--color-ink);
+  --color-plastic: #fafafa; --color-plastic-shade: #cbcbcb; --color-pen: #3d3d3d; --color-pen-shade: #1f1f1f;
+  --color-hairline: var(--color-ink); --color-focus: var(--color-ink);
+  --color-error: #a31800;
+
+  /* Hatching, as on a drawing: a cell that is shut */
+  --hatch: repeating-linear-gradient(135deg, transparent 0 7px, rgb(255 255 255 / 0.17) 7px 8px);
+
+  /* A device: cells with thin black gaps in a black frame */
+  --radius-frame: 28px; --radius-cell: 22px; --gap-cell: 6px;
+  --shadow-frame: 0 2px 4px rgb(0 0 0 / 0.12), 0 30px 60px -20px rgb(0 0 0 / 0.38);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 480ms;
+
+  /* Layout */
+  --container: 1680px; --gutter: 32px; --gap-columns: 24px;
+  --section-gap: 152px;
+  --nav-height: 72px;
+  --z-base: 1; --z-raised: 10; --z-toast: 500;
+}

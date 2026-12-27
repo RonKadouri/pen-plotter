@@ -1,0 +1,6 @@
+export { traceCenterline } from './centerline'
+export { imageBounds, limitSize, MAX_IMAGE_SIDE, MM_PER_PIXEL, toGray } from './gray'
+export { hatchTone } from './hatch-tone'
+export type { TraceOptions } from './ink'
+export { traceOutline } from './outline'
+export { autoThreshold } from './threshold'
