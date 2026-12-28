@@ -63,7 +63,7 @@ export function FilesSection(): ReactNode {
       <div className={styles.terms}>
         <p className={styles.body}>{files.body}</p>
         <p className={styles.body}>
-          {files.credit} <a href={modelUrl('LICENSE.txt')}>{files.modelLicence}</a>
+          <a href={modelUrl('LICENSE.txt')}>{files.modelLicence}</a>
         </p>
         <a className={actions.thin} href={SOURCE_URL}>
           {files.source}

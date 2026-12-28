@@ -119,8 +119,7 @@ export const site = {
   files: {
     title: 'Yours to change and share.',
     body: 'The model is under CC BY-NC-SA 4.0: print, change and share it with credit, not for commercial use. The code is under the MIT licence.',
-    credit: 'The mount’s outline and hook positions were measured from “Customizable Extruder Front Cover for Bambu A1/A1M” by VPrint on MakerWorld (CC BY-NC-SA 4.0).',
-    modelLicence: 'Model credits and licence',
+    modelLicence: 'Model licence',
     blueprint: 'Drawing of the mount from the front, the side and the back: 53 mm wide, 60 mm deep and 74 mm tall',
     licence: 'Code licence text',
     source: 'Source code',

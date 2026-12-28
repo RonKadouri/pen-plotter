@@ -317,7 +317,6 @@ describe('taking it home', () => {
       expect(place.getByRole('link', { name: files.source })).toHaveAttribute('href', 'https://github.com/RonKadouri/pen-plotter/tree/source')
     }
     expect(section('files')).toHaveTextContent('The model is under CC BY-NC-SA 4.0')
-    expect(section('files')).toHaveTextContent('by VPrint on MakerWorld')
     expect(inside('files').getByRole('link', { name: files.modelLicence })).toHaveAttribute('href', '/models/LICENSE.txt')
     expect(existsSync('public/models/LICENSE.txt')).toBe(true)
   })

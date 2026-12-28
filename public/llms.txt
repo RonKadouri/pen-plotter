@@ -1,6 +1,6 @@
 # penplotter.net
 
-> A printable pen plotter kit for the Bambu Lab A1 mini, and a free browser tool that turns SVG, PNG and JPG files into G-code for it. Model: CC BY-NC-SA 4.0. Code: MIT. The mount was drawn from measurements of VPrint's "Customizable Extruder Front Cover for Bambu A1/A1M". Designed and built by Ron Kadouri. Not affiliated with Bambu Lab or STABILO.
+> A printable pen plotter kit for the Bambu Lab A1 mini, and a free browser tool that turns SVG, PNG and JPG files into G-code for it. Model: CC BY-NC-SA 4.0. Code: MIT. Designed and built by Ron Kadouri. Not affiliated with Bambu Lab or STABILO.
 
 ## Pages
 - [Home](https://penplotter.net/): what the kit is, the parts, picture modes, patterns, first run, downloads.

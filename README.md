@@ -70,10 +70,4 @@ npm run dev
 
 The model files are under [CC BY-NC-SA 4.0](public/models/LICENSE.txt): print, change and share them with credit, not for commercial use. The code is under the [MIT licence](LICENSE).
 
-### Credits
-
-The mount's outline and hook positions were measured from "Customizable Extruder Front Cover for Bambu A1/A1M" by VPrint on MakerWorld (CC BY-NC-SA 4.0).
-
-What changed: the mount is a new part drawn from those measurements, with a holder for a pen. The pen carrier and the paper clips are my own design.
-
 Designed and built by Ron Kadouri. Not affiliated with Bambu Lab or STABILO.
