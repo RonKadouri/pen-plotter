@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { site } from '../../i18n/site'
 import { modelUrl, SOURCE_URL, SUPPORT_URL } from '../../links'
 import { sectionHref, toolHref } from '../../router'
+import actions from '../shared/actions.module.css'
 import { PageLink } from '../shared/PageLink'
 import styles from './Footer.module.css'
 
@@ -40,7 +41,7 @@ export function Footer(): ReactNode {
           <p className={styles.note}>{footer.offsets}</p>
           <p className={styles.note}>{footer.affiliation}</p>
           <p className={styles.note}>{footer.maker}</p>
-          <p className={styles.note}><a href={SUPPORT_URL}>{footer.support}</a></p>
+          <p className={styles.note}><a className={`${actions.bold} ${styles.support}`} href={SUPPORT_URL}>{footer.support}</a></p>
         </div>
       </div>
     </footer>

@@ -159,7 +159,7 @@ export const site = {
     notes: 'Notes',
     affiliation: 'Not affiliated with Bambu Lab or STABILO.',
     maker: 'Designed and built by Ron Kadouri.',
-    support: 'Support this project with PayPal',
+    support: 'Donate with PayPal',
   },
   templateNames: {
     bigLoops: 'Big loops',

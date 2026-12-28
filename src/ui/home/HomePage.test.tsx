@@ -288,6 +288,11 @@ describe('taking it home', () => {
     expect(parseRoute(link.getAttribute('href') ?? '')).toEqual({ page: 'tool', template: null, calibrate: false, testHeight: true })
   })
 
+  test('offers to donate beside the files too', () => {
+    open()
+    expect(inside('files').getByRole('link', { name: site.footer.support })).toHaveAttribute('href', 'https://paypal.me/RKadouri')
+  })
+
   test('offers files that exist, each named for its part', () => {
     open()
     const downloads = inside('files').getAllByRole('link').filter((link) => link.hasAttribute('download'))

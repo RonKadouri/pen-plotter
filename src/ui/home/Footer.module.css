@@ -12,3 +12,4 @@
   .columns a { min-height: 44px; }
   .notes { grid-column: 1 / -1; }
 }
+.columns .support { min-height: 48px; margin-block-start: var(--space-xs); font-weight: 700; }

@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react'
 import licence from '../../../LICENSE?raw'
 import blueprintUrl from '../../art/blueprint.svg'
 import { site } from '../../i18n/site'
-import { SOURCE_URL, modelUrl } from '../../links'
+import { SOURCE_URL, SUPPORT_URL, modelUrl } from '../../links'
 import { Arrow } from '../shared/Arrow'
 import { Choice } from '../shared/Choice'
 import actions from '../shared/actions.module.css'
@@ -65,6 +65,9 @@ export function FilesSection(): ReactNode {
         <p className={styles.body}>
           <a href={modelUrl('LICENSE.txt')}>{files.modelLicence}</a>
         </p>
+        <a className={actions.bold} href={SUPPORT_URL}>
+          {site.footer.support}
+        </a>
         <a className={actions.thin} href={SOURCE_URL}>
           {files.source}
         </a>
