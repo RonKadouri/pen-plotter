@@ -1,0 +1,13 @@
+Credits
+
+The mount's outline and hook positions were measured from
+"Customizable Extruder Front Cover for Bambu A1/A1M" by VPrint on MakerWorld
+Original license: CC BY-NC-SA 4.0
+
+What I changed: the mount is a new part drawn from those measurements, with a
+holder for a pen. The pen carrier and the paper clips are my own design.
+
+This model is shared under the same license, CC BY-NC-SA.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Not affiliated with Bambu Lab or STABILO.
