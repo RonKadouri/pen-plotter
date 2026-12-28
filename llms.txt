@@ -11,6 +11,6 @@
 ## Key facts
 - Printer: Bambu Lab A1 mini. The tool lists the A1 as not tested.
 - Pen: STABILO point 88, 0.4 mm.
-- Printed parts: mount and pen carrier, about 50 g of PLA or PETG, plus four test rings for fit.
+- Printed parts: mount and pen carrier, about 50 g of PLA or PETG, plus four test rings for fit and four paper clips to hold the sheet.
 - Drawing area: 160 by 164 mm.
 - Inputs: SVG, PNG, JPG. Outputs: .gcode for the microSD card, .3mf for Bambu Studio (Bambu Studio output not yet tested).
