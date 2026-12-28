@@ -274,6 +274,12 @@ test('every pattern opens in the tool, and the last link leads to the rest', () 
 })
 
 describe('taking it home', () => {
+  test('asks for support in the footer, through PayPal', () => {
+    open()
+    const link = within(screen.getByRole('contentinfo')).getByRole('link', { name: site.footer.support })
+    expect(link).toHaveAttribute('href', 'https://paypal.me/RKadouri')
+  })
+
   test('starts with the height test, without the pen carrier', () => {
     open()
     const [first] = inside('first-run').getAllByRole('listitem')
@@ -291,6 +297,8 @@ describe('taking it home', () => {
       files.of(files.stl, files.rings),
       files.of(files.project, files.carrierFor(files.carrier, files.dots('2'))),
       files.of(files.stl, files.carrierFor(files.carrier, files.dots('2'))),
+      files.of(files.project, files.clips),
+      files.of(files.stl, files.clips),
     ])
     for (const link of downloads) {
       const path = `public${link.getAttribute('href')}`

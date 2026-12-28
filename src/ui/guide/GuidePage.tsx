@@ -33,6 +33,7 @@ function Downloads(): ReactNode {
     { name: files.mount, file: 'a1-mini-pen-mount', kinds: ['stl'] },
     { name: files.rings, file: 'a1-mini-test-rings', kinds: ['3mf', 'stl'] },
     ...RING_DOTS.map((dots) => ({ name: `${files.carrier}, ${files.dots(dots)}`, file: CARRIER_FILES[dots], kinds: ['3mf', 'stl'] })),
+    { name: files.clips, file: 'a1-mini-paper-clips', kinds: ['3mf', 'stl'] },
   ]
   return (
     <ul className={styles.files}>

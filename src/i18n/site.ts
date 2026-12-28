@@ -137,6 +137,10 @@ export const site = {
     dots: (dots: string): string => (dots === '1' ? '1 dot' : `${dots} dots`),
     carrierFor: (carrier: string, dots: string): string => `${carrier} for the ring with ${dots}`,
     carrierPrint: '4 walls, 100% infill, 5 mm brim, no supports',
+    clips: 'Paper clips',
+    clipsSize: 'Four clips, each 26 by 16 by 28 mm',
+    clipsPrint: '4 walls, 100% infill, 2.5 mm brim, no supports',
+    clipsUse: 'They hold the paper on the bed. The 3MF has all four, the STL has one.',
     stl: 'Download STL',
     project: 'Download 3MF',
     of: (action: string, part: string): string => `${action}, ${part}`,
@@ -155,6 +159,7 @@ export const site = {
     notes: 'Notes',
     affiliation: 'Not affiliated with Bambu Lab or STABILO.',
     maker: 'Designed and built by Ron Kadouri.',
+    support: 'Support this project with PayPal',
   },
   templateNames: {
     bigLoops: 'Big loops',

@@ -44,7 +44,7 @@ test('leads to the tests, the tool and the model', () => {
 
 test('offers every file there is', () => {
   const links = within(screen.getByRole('region', { name: 'Print the parts' })).getAllByRole('link')
-  expect(new Set(links.map((link) => link.getAttribute('href'))).size).toBe(11)
+  expect(new Set(links.map((link) => link.getAttribute('href'))).size).toBe(13)
   for (const link of links) expect(existsSync(`public${link.getAttribute('href')}`)).toBe(true)
 })
 

@@ -57,10 +57,10 @@ test('offers model files that are really there', async ({ page, request, baseURL
   const links: string[] = []
   for (const dots of ['1 dot', '2 dots', '3 dots', '4 dots']) {
     await page.getByText(dots, { exact: true }).click()
-    links.push(...(await page.locator('a[href*="models/"]').evaluateAll((all) => all.map((link) => (link as HTMLAnchorElement).href))))
+    links.push(...(await page.locator('a[download][href*="models/"]').evaluateAll((all) => all.map((link) => (link as HTMLAnchorElement).href))))
   }
-  // The mount, the rings and four carriers, all but the mount in two kinds.
-  expect(new Set(links).size).toBe(11)
+  // The mount, the rings, four carriers and the clips, all but the mount in two kinds.
+  expect(new Set(links).size).toBe(13)
   expect(new Set(links.map((link) => link.split('.').at(-1)))).toEqual(new Set(['stl', '3mf']))
   for (const link of new Set(links)) {
     expect(link.startsWith(baseURL ?? '')).toBe(true)

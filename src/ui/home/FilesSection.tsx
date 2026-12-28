@@ -87,6 +87,16 @@ export function FilesSection(): ReactNode {
         </a>
       </PartFiles>
       <CarrierFiles />
+      <PartFiles name={files.clips} size={files.clipsSize} print={files.clipsPrint} use={files.clipsUse}>
+        <a className={actions.bold} href={modelUrl('a1-mini-paper-clips.3mf')} download aria-label={files.of(files.project, files.clips)}>
+          {files.project}
+          <Arrow to="down" />
+        </a>
+        <a className={actions.thin} href={modelUrl('a1-mini-paper-clips.stl')} download aria-label={files.of(files.stl, files.clips)}>
+          {files.stl}
+          <Arrow to="down" />
+        </a>
+      </PartFiles>
       <details className={styles.licence}>
         <summary>{files.licence}</summary>
         <pre className={styles.text}>{licence}</pre>
