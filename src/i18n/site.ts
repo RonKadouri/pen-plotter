@@ -14,6 +14,7 @@ export const site = {
     firstRun: 'First run',
     guide: 'Guide',
     tool: 'The tool',
+    donate: 'Donate',
   },
   hero: {
     title: 'Bambu Lab A1 mini pen plotter',

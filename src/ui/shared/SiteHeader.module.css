@@ -4,5 +4,10 @@
 .section { display: inline-flex; align-items: center; min-height: 48px; text-decoration: none; white-space: nowrap; }
 .section:hover { text-decoration: underline; }
 
+.links .donate { font-weight: var(--weight-bold); border-width: 2px; }
+
 /* The sections are a short scroll away; the tool is not. */
 @media (max-width: 60rem) { .section { display: none; } }
+@media (max-width: 80rem) { .links { gap: var(--space-md); } }
+@media (max-width: 30rem) { .header, .links { gap: var(--space-xs); } .links a { padding-inline: var(--space-md); } }
+@media (max-width: 23rem) { .home { font-size: 1.25rem; } .links a { gap: 0; padding-inline: var(--space-sm); font-size: var(--text-sm); } .links a svg { display: none; } }
