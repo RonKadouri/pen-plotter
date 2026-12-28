@@ -26,7 +26,7 @@ export const site = {
     facts: [
       { name: 'Drawing area', value: '160 by 164 mm' },
       { name: 'Opens', value: 'SVG, PNG and JPG' },
-      { name: 'Licence', value: 'MIT, free to sell' },
+      { name: 'Licence', value: 'CC BY-NC-SA model, MIT code' },
     ],
   },
   kit: {
@@ -117,10 +117,12 @@ export const site = {
     guide: 'Read the setup guide',
   },
   files: {
-    title: 'Yours, even to sell.',
-    body: 'The model and the code are under the MIT licence. Print, install, change and sell them.',
+    title: 'Yours to change and share.',
+    body: 'The model is under CC BY-NC-SA 4.0: print, change and share it with credit, not for commercial use. The code is under the MIT licence.',
+    credit: 'The mount’s outline and hook positions were measured from “Customizable Extruder Front Cover for Bambu A1/A1M” by VPrint on MakerWorld (CC BY-NC-SA 4.0).',
+    modelLicence: 'Model credits and licence',
     blueprint: 'Drawing of the mount from the front, the side and the back: 53 mm wide, 60 mm deep and 74 mm tall',
-    licence: 'Licence text',
+    licence: 'Code licence text',
     source: 'Source code',
     mount: 'Mount',
     mountSize: '60 by 53 by 74 mm',

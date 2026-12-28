@@ -36,5 +36,5 @@ export const FAQ: readonly Question[] = [
     answer: 'Save it for the microSD card and start it from the printer. The tool can also save a .3mf for Bambu Studio, but no pen file has run from Bambu Studio yet.',
   },
   { question: 'Does it work on the Bambu Lab A1?', answer: 'It hasn’t been tested. The kit was printed and fitted on an A1 mini only.' },
-  { question: 'Is it free?', answer: 'Yes. The model and the code are under the MIT licence. You can print, change and sell them.' },
+  { question: 'Is it free?', answer: 'Yes. The model is under CC BY-NC-SA 4.0, so you can print, change and share it with credit, but not for commercial use. The code is under the MIT licence.' },
 ]

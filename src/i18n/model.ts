@@ -81,7 +81,9 @@ export const model = {
     title: 'Small print',
     lines: [
       'Keep the nozzle and the bed cold while the pen is in. Let the printer cool and switch it off before you change the cover.',
-      'The hook positions were measured from “Customizable Extruder Front Cover for Bambu A1/A1M” by VPrint.',
+      'The mount’s outline and hook positions were measured from “Customizable Extruder Front Cover for Bambu A1/A1M” by VPrint on MakerWorld. Original licence: CC BY-NC-SA 4.0.',
+      'What changed: the mount is a new part drawn from those measurements, with a holder for a pen. The pen carrier and the paper clips are Ron Kadouri’s own design.',
+      'This model is shared under the same licence, CC BY-NC-SA.',
       'Bambu Lab and STABILO are trademarks of their owners. This project isn’t connected to either company.',
     ],
   },

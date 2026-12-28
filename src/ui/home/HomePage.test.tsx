@@ -316,7 +316,10 @@ describe('taking it home', () => {
     for (const place of [inside('files'), inFooter]) {
       expect(place.getByRole('link', { name: files.source })).toHaveAttribute('href', 'https://github.com/RonKadouri/pen-plotter/tree/source')
     }
-    expect(section('files')).toHaveTextContent('The model and the code are under the MIT licence.')
+    expect(section('files')).toHaveTextContent('The model is under CC BY-NC-SA 4.0')
+    expect(section('files')).toHaveTextContent('by VPrint on MakerWorld')
+    expect(inside('files').getByRole('link', { name: files.modelLicence })).toHaveAttribute('href', '/models/LICENSE.txt')
+    expect(existsSync('public/models/LICENSE.txt')).toBe(true)
   })
 
   test('shows the licence that comes with the project', () => {

@@ -15,7 +15,7 @@ export const PAGES: Readonly<Record<PageName, PageText>> = {
   home: {
     path: '/',
     title: 'Bambu Lab A1 mini pen plotter: printable mount and SVG to G-code',
-    description: 'Turn a Bambu Lab A1 mini into a pen plotter with two printed parts and a STABILO point 88. The browser tool turns SVG, PNG and JPG files into G-code. Free, MIT licence.',
+    description: 'Turn a Bambu Lab A1 mini into a pen plotter with two printed parts and a STABILO point 88. The browser tool turns SVG, PNG and JPG files into G-code. Free and open source.',
   },
   model: {
     path: '/model/',
